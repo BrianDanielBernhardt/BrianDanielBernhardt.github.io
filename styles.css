@@ -280,3 +280,135 @@ body .nav-footer {border-top:1px solid var(--stroke);background:var(--white);col
   .site-seminar-section .seminar-mini-body { padding: 24px; }
   .site-seminar-section .seminar-mini-body h3 { font-size: 1.22rem; }
 }
+
+/* ================================================================
+   NAVY & SILVER — HYBRID ACADEMIC THEME (December 2026)
+   Design-only update. Preserves all existing layout and content.
+   Color system: midnight #0d1929 | navy #182c43 | steel #316f9d
+   ================================================================ */
+:root {
+  --ink: #14243a;
+  --slate: #53647a;
+  --muted: #6b7a8d;
+  --accent: #316f9d;
+  --accent-dark: #234e75;
+  --accent-pale: #e8f1f8;
+  --paper: #f5f7fa;
+  --stroke: #dce4ec;
+  --white: #ffffff;
+  --soft: #edf2f7;
+}
+
+/* Airy silver surfaces and sharp navy type on all six pages. */
+body { background:var(--paper); color:var(--ink); }
+a { color:var(--accent-dark); }
+a:hover { color:#173d61; }
+a:focus-visible, button:focus-visible { outline:3px solid #7cadd0; outline-offset:3px; }
+.preview-navbar { background:#fff; border-bottom-color:var(--stroke); }
+.preview-nav-links a:hover,
+.preview-nav-links a.active { color:var(--accent-dark) !important; }
+.preview-footer { border-top-color:var(--stroke); color:var(--muted); }
+
+/* Dark editorial first impression; keep the portrait/profile panel white. */
+.hero {
+  background:
+    radial-gradient(circle at 87% 12%, rgba(128,177,216,.18), transparent 39%),
+    linear-gradient(120deg, #0d1929 0%, #14283e 58%, #1d3853 100%);
+  border-color:#314a61;
+  box-shadow:0 22px 50px rgba(13,25,41,.12);
+}
+.hero:after {
+  border-color:rgba(177,208,233,.09);
+  right:-250px;
+  top:-220px;
+}
+.hero > div:first-child { position:relative; z-index:1; }
+.hero .eyebrow, .hero .eyebrow:before { color:#a9cce6; }
+.hero .eyebrow:before { background:#a9cce6; }
+.hero .hero-title { color:#f8fbff; }
+.hero .hero-title span { color:#a8cdea; }
+.hero .hero-lead { color:#c8d6e5; }
+.hero .hero-lead strong { color:#f6f9fc; }
+.hero .btn-primary-site {
+  background:#497fac;
+  border-color:#497fac;
+  color:#fff !important;
+}
+.hero .btn-primary-site:hover { background:#6197c4; border-color:#6197c4; }
+.hero .btn-secondary-site {
+  background:transparent;
+  color:#ecf4fb !important;
+  border-color:#8babc4;
+}
+.hero .btn-secondary-site:hover { background:rgba(215,230,243,.12); }
+.hero .hero-aside {
+  background:#fdfefe;
+  border-color:#bdcad8;
+  box-shadow:0 22px 44px rgba(0,0,0,.24);
+}
+.hero .hero-aside .mono { color:var(--accent-dark); }
+.hero .hero-aside h3 { color:var(--ink); }
+.hero .hero-aside p { color:var(--slate); }
+.hero .hero-aside .section-link { color:var(--accent-dark); }
+.hero .hero-portrait { background:#d5dfe8; }
+
+/* Elegant silver-neutral cards, blue rather than teal interface details. */
+.theme-card,.work-card,.text-card,.res-card,.pub-entry,.contact-card,
+.talk-card,.media-feature,.photo-story,.outreach-teaser > div,
+.bio-panel aside,.seminar-showcase,.site-seminar-section .seminar-mini-card {
+  border-color:var(--stroke);
+  box-shadow:0 5px 19px rgba(17,35,55,.035);
+}
+.theme-card .card-icon { color:var(--accent-dark); background:var(--accent-pale); }
+.tag { background:#eef4f9; border-color:#d6e3ee; color:#315d7e; }
+.talk-type,.photo-type { background:#e9f1f8; color:#315d7e; }
+.talk-number { color:#a7bacd; }
+.work-card .card-footer { border-color:#e4eaf0; }
+.milestone { border-left-color:#c3d2e0; }
+.milestone:before { box-shadow:0 0 0 1px #85a8c5; }
+.timeline { border-left-color:#cbd9e7; }
+.timeline-item:before { box-shadow:0 0 0 1px #85a8c5; }
+
+/* Soft silver panels where cards include original white-background plots. */
+.seminar-art,.site-seminar-section .seminar-mini-visual {
+  background:#edf2f7;
+}
+.seminar-links a { color:var(--accent-dark); text-decoration-color:#adc7da; }
+.photo-story a { background:#edf2f7; }
+.degree-image-panel { background:#edf3f8; }
+.cv-callout {
+  background:linear-gradient(120deg,#e5eef7,#f9fbfd);
+  border-color:#d0dfeb;
+}
+.editorial-strip {
+  background:linear-gradient(120deg,#e7eff8,#f8fafc);
+  border-color:#d2dfec;
+}
+.note-band {
+  background:#eaf1f8;
+  border-color:#d3e2ef;
+  border-left-color:var(--accent);
+  color:#2c4e6a;
+}
+
+/* Maintain the featured dark sections as refined navy, not full dark mode. */
+.photo-feature-strip {
+  background:linear-gradient(125deg,#0d1929,#1b344c);
+}
+.photo-feature-copy .eyebrow,.feature-location { color:#b6d2e7; }
+.photo-feature-copy .eyebrow:before { background:#b6d2e7; }
+.cta {
+  background:linear-gradient(120deg,#0d1929,#1b3550);
+  border:1px solid #2e465d;
+}
+.cta .btn-secondary-site {
+  color:var(--accent-dark) !important;
+  background:#f5f9fd;
+  border-color:#f5f9fd;
+}
+
+/* Mobile remains the same single-column layout as the original site. */
+@media (max-width:670px) {
+  .hero { box-shadow:0 12px 28px rgba(13,25,41,.1); }
+  .hero .hero-title { color:#f8fbff; }
+}
