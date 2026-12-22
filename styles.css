@@ -457,3 +457,87 @@ body {
     background-attachment: scroll;
   }
 }
+
+
+/* =========================================
+   EDUCATION — UNIVERSITY LOGOS
+   ========================================= */
+
+.education-card {
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 18px;
+  padding: 28px 32px;
+  box-shadow: 0 8px 24px rgba(20, 40, 65, 0.035);
+}
+
+.education-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid #d9e2ec;
+}
+
+.education-entry:last-child {
+  border-bottom: none;
+}
+
+.education-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.education-info h3 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.education-info p {
+  margin: 0;
+  line-height: 1.6;
+  color: #526780;
+}
+
+.education-logo {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+/* Circular UNICAS logo */
+
+.education-logo[src$="cassino.jpeg"] {
+  border-radius: 50%;
+}
+
+/* Mobile layout */
+
+@media (max-width: 670px) {
+  .education-card {
+    padding: 16px 20px;
+  }
+
+  .education-entry {
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .education-logo {
+    width: 45px;
+    height: 45px;
+  }
+
+  .education-info h3 {
+    font-size: 1rem;
+  }
+
+  .education-info p {
+    font-size: 0.9rem;
+  }
+}
+
