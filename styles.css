@@ -541,3 +541,53 @@ body {
   }
 }
 
+/* Professional timeline — institutional logos */
+
+.timeline .timeline-item {
+  position: relative;
+  padding-right: 155px;
+}
+
+.timeline-logo {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+}
+
+.timeline-logo.unicas-logo {
+  border-radius: 50%;
+}
+
+.timeline-logo.uai-logo {
+  transform: scale(1.12);
+}
+
+.timeline-logo.indatis-logo {
+  width: 125px;
+  height: 52px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 670px) {
+  .timeline .timeline-item {
+    padding-right: 65px;
+  }
+
+  .timeline-logo {
+    width: 38px;
+    height: 38px;
+    right: 4px;
+    top: 8px;
+  }
+
+  .timeline-logo.indatis-logo {
+    width: 55px;
+    height: 38px;
+  }
+}
